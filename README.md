@@ -37,7 +37,7 @@ is the FFmpeg major version, like for [FFmpegDotNet](https://www.nuget.org/packa
 | 8.x (e.g. 8.3.0.0) | 8.x | 8.1 |
 
 Use the one that matches the FFmpegDotNet version and the FFmpeg binaries of your application; both behave the same.
-The FFmpeg binaries are not included: install FFmpeg, or use [FFmpegDotNet.bin.winx64](https://www.nuget.org/packages/FFmpegDotNet.bin.winx64) of the same major version on Windows.
+The FFmpeg binaries are not included: install FFmpeg, or use [FFmpegDotNet.bin.lgpl](https://www.nuget.org/packages/FFmpegDotNet.bin.lgpl) of the same major version (check all FFmpegDotNet.bin.(gpl|lgpl) pacakges).
 
 ### Loading FFmpeg
 
