@@ -18,7 +18,7 @@
 		<!-- FFmpeg binaries matching the FFmpegDotNet version FFmpeg.Skia is built against (see Directory.Build.props) -->
 		<PackageReference Condition="'$(FFmpegMajor)' == '8'" Include="FFmpegDotNet.bin.winx64" Version="8.1.2.4" />
 		<PackageReference Condition="'$(FFmpegMajor)' == '9'" Include="FFmpegDotNet.bin.winx64" Version="9.0.2.1" />
-		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
 		<PackageReference Include="MSTest.TestAdapter" Version="4.5.3" />
 		<PackageReference Include="MSTest.TestFramework" Version="4.5.3" />
 	</ItemGroup>
